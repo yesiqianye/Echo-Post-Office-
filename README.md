@@ -4,7 +4,7 @@
 
 ## 游玩
 
-用现代浏览器打开 `回声邮局.html`，无需安装依赖。它包含全部代码、插画和样式，没有联网请求。也可以在本目录运行 `python3 -m http.server 4173`，访问 http://localhost:4173 。
+[打开网页版直接玩](https://yesiqianye.github.io/Echo-Post-Office-/)。本地试玩可在本目录运行 `python3 -m http.server 4173`，访问 http://localhost:4173 。要生成单文件离线版，先运行 `node build.mjs`，再用现代浏览器打开 `回声邮局.html`。
 
 第 1 关是箱子顺序题，第 2 关介绍门与回声，第 3～5 关探索操作回放与时机，第 6～8 关组合站位、机关和分拣顺序。底部编号可自由跳关；想直接体验新机制，可以从第 3 关开始。
 
@@ -61,4 +61,3 @@ node build.mjs
 - Chromium 中键盘完成全部八关，检查撤销、保留录像重试、删除录像、提示、结局和手机布局，无 JavaScript 页面错误。
 - 已验证单文件在网络断开后仍可操作。当前测试环境的浏览器策略不允许 file:// 导航，因此单文件通过 HTTP 载入后断网验证；普通本地浏览器可直接打开 HTML。
 
-[在线游玩](https://yesiqianye.github.io/Echo-Post-Office-/)（GitHub Pages 启用后可访问）。
